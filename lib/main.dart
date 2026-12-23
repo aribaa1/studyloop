@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
+import 'screens/auth/splash_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -20,14 +21,7 @@ class StudyLoopApp extends StatelessWidget {
         colorSchemeSeed: const Color(0xFF0F766E),
         useMaterial3: true,
       ),
-      home: const Scaffold(
-        body: Center(
-          child: Text(
-            'StudyLoop - Firebase connected!',
-            style: TextStyle(fontSize: 20),
-          ),
-        ),
-      ),
+      home: const SplashScreen(),
     );
   }
 }
